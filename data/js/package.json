@@ -13,7 +13,7 @@
     "@typescript-eslint/parser": "8.74.0",
     "eslint": "8.57",
     "eslint-config-prettier": "10.1",
-    "eslint-plugin-jest": "29.17",
+    "eslint-plugin-jest": "29.18",
     "jest": "30.5",
     "prettier": "3.10",
     "rimraf": "6.1",
