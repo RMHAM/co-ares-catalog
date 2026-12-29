@@ -1,5 +1,5 @@
-import * as admin from 'firebase-admin';
+import { initializeApp } from 'firebase-admin/app';
 
 export { newUser } from './newUser';
 
-admin.initializeApp();
+initializeApp();
