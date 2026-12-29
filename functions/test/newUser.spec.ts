@@ -1,6 +1,6 @@
 import * as assert from 'assert';
-import admin from 'firebase-admin';
-import { UserRecord } from 'firebase-admin/auth';
+import type { UserRecord } from 'firebase-admin/auth';
+import { getFirestore } from 'firebase-admin/firestore';
 import fft from 'firebase-functions-test';
 
 import { newUser } from '../src';
@@ -20,11 +20,7 @@ describe('newUser', () => {
   });
 
   it('should set the user name', async () => {
-    const userDoc = await admin
-      .firestore()
-      .collection('users')
-      .doc(user.uid)
-      .get();
+    const userDoc = await getFirestore().collection('users').doc(user.uid).get();
     assert.equal(userDoc.data()?.name, 'Test User');
   });
 
